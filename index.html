@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LUXORA — Premium aksessuarlar, soatlar, uzuklar va hashamatli taqinchoqlar internet-do'koni." />
+  <title>LUXORA — Premium Aksessuarlar Internet Do‘koni</title>
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="top-banner">
+    <p><i class="fa-solid fa-gem"></i> O‘zbekiston bo‘ylab 1 000 000 so‘mdan yuqori xaridlarga bepul kuryerlik yetkazib berish!</p>
+  </div>
+
+  <!-- STICKY NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" data-nav="home">
+        <span class="logo-diamond">◆</span>
+        <span class="logo-text">LUXORA</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-nav="home">Bosh sahifa</a>
+        <a href="#catalog" class="nav-link" data-category="Soatlar">Soatlar</a>
+        <a href="#catalog" class="nav-link" data-category="Uzuklar">Uzuklar</a>
+        <a href="#catalog" class="nav-link" data-category="Taqinchoqlar">Taqinchoqlar</a>
+        <a href="#new-arrivals" class="nav-link" data-nav="new-arrivals">Yangi mahsulotlar</a>
+        <a href="#about" class="nav-link" data-nav="about">Biz haqimizda</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openWishlistBtn" title="Sevimlilar" aria-label="Sevimlilar">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn" id="openCartBtn" title="Savatcha" aria-label="Savatcha">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+
+        <button class="auth-btn" id="openAuthBtn">
+          <i class="fa-regular fa-user"></i>
+          <span id="authBtnText">Kirish / Ro‘yxatdan o‘tish</span>
+        </button>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menyuni ochish">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="hero-subtitle">HAQIQIY HAShAMAT KOLLEKSIYASI • 2026</span>
+      <h1 class="hero-title">LUXORA — Your Style, Your Luxury</h1>
+      <p class="hero-desc">Har bir detalda nafislik va hashamat! Shveysariya aniqligidagi soatlar, 585 va 750 probali oltin uzuklar hamda eksklyuziv zargarlik taqinchoqlari.</p>
+      <div class="hero-buttons">
+        <a href="#catalog" class="btn btn-gold" id="heroShopBtn">
+          <span>Xarid qilish</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#discounts" class="btn btn-outline-light">
+          <span>Chegirmalar (-30% gacha)</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <strong>64+</strong>
+          <span>Eksklyuziv modellar</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <strong>100%</strong>
+          <span>Sertifikatlangan sifat</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <strong>24/7</strong>
+          <span>VIP mijozlar xizmati</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW ARRIVALS CAROUSEL -->
+  <section class="section new-arrivals-section" id="new-arrivals">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="section-tag">YANGI KOLLEKSIYA</span>
+          <h2 class="section-title">Yangi mahsulotlar</h2>
+        </div>
+        <div class="carousel-controls">
+          <button class="circle-btn" id="carouselPrev" aria-label="Oldingi"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="circle-btn" id="carouselNext" aria-label="Keyingi"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+      <div class="carousel-wrapper">
+        <div class="carousel-track" id="newArrivalsTrack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CATALOG SECTION -->
+  <section class="section catalog-section" id="catalog">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">KATALOG</span>
+        <h2 class="section-title">Premium Aksessuarlar To‘plami</h2>
+        <p class="section-subtitle">O‘zingizga mos nafis uslubni tanlang — har bir mahsulot maxsus sovg‘a qutisi va kafolat sertifikati bilan taqdim etiladi.</p>
+      </div>
+
+      <!-- SEARCH, FILTER & SORT TOOLBAR -->
+      <div class="catalog-toolbar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Mahsulot nomi yoki kategoriya bo‘yicha qidirish..." />
+          <button id="clearSearchBtn" class="clear-search" title="Tozalash" style="display:none;"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="sort-box">
+          <label for="sortSelect"><i class="fa-solid fa-arrow-up-wide-short"></i> Saralash:</label>
+          <select id="sortSelect">
+            <option value="default">Tavsiya etilgan</option>
+            <option value="price-asc">Narx: Arzondan qimmatga</option>
+            <option value="price-desc">Narx: Qimmatdan arzonga</option>
+            <option value="rating-desc">Reyting: Eng yuqori</option>
+            <option value="discount-desc">Eng katta chegirmalar</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- MAIN CATEGORY TABS -->
+      <div class="category-tabs" id="mainCategoryTabs">
+        <button class="cat-tab active" data-cat="Hammasi">Barchasi (64)</button>
+        <button class="cat-tab" data-cat="Soatlar">⌚ Soatlar</button>
+        <button class="cat-tab" data-cat="Uzuklar">💍 Uzuklar</button>
+        <button class="cat-tab" data-cat="Taqinchoqlar">✨ Taqinchoqlar</button>
+      </div>
+
+      <!-- SUBCATEGORY CHIPS -->
+      <div class="subcategory-chips" id="subcategoryChips"></div>
+
+      <!-- ACTIVE FILTER INFO -->
+      <div class="results-meta">
+        <span id="resultsCountText">64 ta mahsulot ko‘rsatilmoqda</span>
+        <button class="reset-filters-btn" id="resetFiltersBtn" style="display:none;">
+          <i class="fa-solid fa-rotate-left"></i> Filtrlarni tozalash
+        </button>
+      </div>
+
+      <!-- PRODUCTS GRID -->
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- DISCOUNTS SECTION -->
+  <section class="section discounts-section" id="discounts">
+    <div class="container">
+      <div class="section-header center">
+        <span class="section-tag">MAXSUS TAKLIFLAR</span>
+        <h2 class="section-title">Chegirmadagi Eksklyuziv Mahsulotlar</h2>
+        <p class="section-subtitle">Cheklangan muddatli maxsus narxlar — hashamatli aksessuarlarni qulay shartlarda xarid qiling.</p>
+      </div>
+      <div class="products-grid" id="discountsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-image-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80"
+          alt="LUXORA zargarlik ustaxonasi"
+          onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22600%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23141414%22/><text x=%2250%25%22 y=%2250%25%22 fill=%22%23C9A84C%22 font-family=%22serif%22 font-size=%2236%22 text-anchor=%22middle%22>LUXORA ATELIER</text></svg>';"
+        />
+        <div class="about-badge">
+          <span class="badge-year">2018</span>
+          <span>yildan beri ishonch va nafislik ramzi</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="section-tag">BIZ HAQIMIZDA</span>
+        <h2 class="section-title">Har Bir Detalda Mukammallik San’ati</h2>
+        <p><strong>LUXORA</strong> — bu zamonaviy did va klassik hashamat uyg‘unligini qadrlovchilar uchun yaratilgan premium aksessuarlar brendi. Bizning kolleksiyamizda dunyoning yetakchi soatsozlik an’analari hamda yuqori probali qimmatbaho metallardan ishlangan zargarlik buyumlari jamlangan.</p>
+        <p>Har bir buyum sinchkovlik bilan saralanadi, xalqaro sifat nazoratidan o‘tadi va mijozlarimizga maxsus baxmal qutida, rasmiy kafolat sertifikati bilan yetkaziladi.</p>
+        <div class="about-features">
+          <div class="about-feat">
+            <i class="fa-solid fa-certificate"></i>
+            <div>
+              <h4>Rasmiy Kafolat</h4>
+              <p>Barcha soat va taqinchoqlarga 2 yillik rasmiy kafolat beriladi.</p>
+            </div>
+          </div>
+          <div class="about-feat">
+            <i class="fa-solid fa-truck-fast"></i>
+            <div>
+              <h4>Tezkor Yetkazib Berish</h4>
+              <p>Toshkent bo‘ylab 2 soatda, viloyatlarga 24 soat ichida yetkazamiz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-tag">ALOQA</span>
+        <h2 class="section-title">Biz Bilan Bog‘laning</h2>
+        <p>Savollaringiz bormi yoki shaxsiy maslahat kerakmi? Mutaxassislarimiz sizga mamnuniyat bilan yordam berishadi.</p>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Bosh Butik Manzili:</strong>
+              <span>Toshkent sh., Amir Temur shoh ko‘chasi, 108-uy</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Telefon raqam:</strong>
+              <span>+998 (71) 200-88-99</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <strong>Elektron pochta:</strong>
+              <span>info@luxora.uz</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <strong>Ish vaqti:</strong>
+              <span>Har kuni 10:00 dan 22:00 gacha</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Xabar yuborish</h3>
+        <div class="form-group">
+          <label for="contactName">Ismingiz</label>
+          <input type="text" id="contactName" required placeholder="Ismingizni kiriting" />
+        </div>
+        <div class="form-group">
+          <label for="contactPhone">Telefon raqamingiz</label>
+          <input type="tel" id="contactPhone" required placeholder="+998 90 123 45 67" />
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Xabar matni</label>
+          <textarea id="contactMessage" rows="4" required placeholder="Sizni qiziqtirgan mahsulot yoki savolingizni yozing..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold btn-full">Xabarni yuborish</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#home" class="brand-logo footer-logo">
+          <span class="logo-diamond">◆</span>
+          <span class="logo-text">LUXORA</span>
+        </a>
+        <p class="footer-desc">LUXORA — Your Style, Your Luxury. Har bir detalda nafislik va hashamatni his eting.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://t.me" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kategoriyalar</h4>
+        <ul>
+          <li><a href="#catalog" data-footer-cat="Soatlar">Soatlar kolleksiyasi</a></li>
+          <li><a href="#catalog" data-footer-cat="Uzuklar">Oltin va olmos uzuklar</a></li>
+          <li><a href="#catalog" data-footer-cat="Taqinchoqlar">Zargarlik taqinchoqlari</a></li>
+          <li><a href="#discounts">Maxsus chegirmalar</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ma’lumotlar</h4>
+        <ul>
+          <li><a href="#about">Biz haqimizda</a></li>
+          <li><a href="#contact">Aloqa ma’lumotlari</a></li>
+          <li><button type="button" class="footer-link-btn" id="openDeliveryInfoBtn">Yetkazib berish haqida ma’lumot</button></li>
+          <li><button type="button" class="footer-link-btn" id="openPrivacyPolicyBtn">Maxfiylik siyosati</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aloqa va Manzil</h4>
+        <p><i class="fa-solid fa-location-dot"></i> Toshkent sh., Amir Temur ko‘chasi, 108</p>
+        <p><i class="fa-solid fa-phone"></i> +998 (71) 200-88-99</p>
+        <p><i class="fa-solid fa-envelope"></i> info@luxora.uz</p>
+        <p><i class="fa-brands fa-telegram"></i> @luxora_uz_official</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 LUXORA Premium Accessories. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS & DRAWERS ==================== -->
+
+  <!-- 1. PRODUCT QUICK VIEW + IMAGE ZOOM MODAL -->
+  <div class="modal-backdrop" id="productModal">
+    <div class="modal-box product-modal-box">
+      <button class="modal-close" data-close="productModal" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      <div class="product-detail-grid" id="productDetailContent"></div>
+    </div>
+  </div>
+
+  <!-- 2. FULLSCREEN IMAGE LIGHTBOX ZOOM -->
+  <div class="modal-backdrop lightbox-backdrop" id="imageZoomModal">
+    <button class="modal-close light-close" data-close="imageZoomModal" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox-content">
+      <img id="zoomedImage" src="" alt="Kattalashtirilgan mahsulot rasmi" />
+      <p id="zoomedCaption"></p>
+    </div>
+  </div>
+
+  <!-- 3. AUTH MODAL (LOGIN & REGISTRATION) -->
+  <div class="modal-backdrop" id="authModal">
+    <div class="modal-box auth-modal-box">
+      <button class="modal-close" data-close="authModal" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      <div class="auth-header">
+        <span class="logo-diamond">◆</span>
+        <h3>LUXORA Shaxsiy Kabinet</h3>
+        <p class="demo-note"><i class="fa-solid fa-circle-info"></i> Demo rejim: ma’lumotlar brauzeringizda (localStorage) saqlanadi.</p>
+      </div>
+
+      <!-- Logged-in Profile View -->
+      <div id="userProfileView" style="display:none;">
+        <div class="profile-card">
+          <div class="profile-avatar" id="profileAvatar">L</div>
+          <h4 id="profileFullName">Foydalanuvchi</h4>
+          <p id="profileEmail">email@luxora.uz</p>
+          <p id="profilePhone">+998 90 000 00 00</p>
+        </div>
+        <button class="btn btn-dark btn-full" id="logoutBtn">
+          <i class="fa-solid fa-right-from-bracket"></i> Tizimdan chiqish
+        </button>
+      </div>
+
+      <!-- Auth Tabs & Forms -->
+      <div id="authFormsWrapper">
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-auth-tab="login">Tizimga kirish</button>
+          <button type="button" class="auth-tab" data-auth-tab="register">Ro‘yxatdan o‘tish</button>
+        </div>
+
+        <div class="auth-alert" id="authAlert" style="display:none;"></div>
+
+        <!-- LOGIN FORM -->
+        <form id="loginForm" class="auth-form">
+          <div class="form-group">
+            <label for="loginEmail">Email manzil</label>
+            <input type="email" id="loginEmail" required placeholder="example@mail.uz" />
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Parol</label>
+            <div class="password-field">
+              <input type="password" id="loginPassword" required placeholder="Parolingizni kiriting" />
+              <button type="button" class="toggle-password" data-target="loginPassword" aria-label="Parolni ko‘rsatish">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Tizimga kirish</button>
+        </form>
+
+        <!-- REGISTER FORM -->
+        <form id="registerForm" class="auth-form" style="display:none;">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="regFirstName">Ism *</label>
+              <input type="text" id="regFirstName" required placeholder="Azizbek" />
+            </div>
+            <div class="form-group">
+              <label for="regLastName">Familiya *</label>
+              <input type="text" id="regLastName" required placeholder="Karimov" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="regPhone">Telefon raqami *</label>
+            <input type="tel" id="regPhone" required placeholder="+998 90 123 45 67" />
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email *</label>
+            <input type="email" id="regEmail" required placeholder="azizbek@mail.uz" />
+          </div>
+          <div class="form-group">
+            <label for="regPassword">Parol * (kamida 6 ta belgi)</label>
+            <div class="password-field">
+              <input type="password" id="regPassword" required placeholder="Kamida 6 ta belgi" />
+              <button type="button" class="toggle-password" data-target="regPassword" aria-label="Parolni ko‘rsatish">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="regConfirmPassword">Parolni tasdiqlash *</label>
+            <div class="password-field">
+              <input type="password" id="regConfirmPassword" required placeholder="Parolni qayta kiriting" />
+              <button type="button" class="toggle-password" data-target="regConfirmPassword" aria-label="Parolni ko‘rsatish">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Ro‘yxatdan o‘tish</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. CART & CHECKOUT DRAWER -->
+  <div class="drawer-backdrop" id="cartDrawer">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3><i class="fa-solid fa-bag-shopping"></i> Savatcha</h3>
+        <button class="modal-close" data-close="cartDrawer" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="drawer-body" id="cartItemsContainer"></div>
+
+      <div class="drawer-footer" id="cartFooter">
+        <div class="cart-summary-row">
+          <span>Jami to‘lov summasi:</span>
+          <strong id="cartTotalPrice">0 so‘m</strong>
+        </div>
+        <button class="btn btn-gold btn-full" id="proceedCheckoutBtn">
+          Buyurtmani rasmiylashtirish <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. CHECKOUT MODAL -->
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal-box checkout-modal-box">
+      <button class="modal-close" data-close="checkoutModal" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      <h3>Buyurtmani Rasmiylashtirish</h3>
+      <p class="demo-note"><i class="fa-solid fa-shield-halved"></i> Demo to‘lov rejimi: Buyurtmangiz muvaffaqiyatli qabul qilinadi va operator tasdig‘iga yuboriladi.</p>
+
+      <form id="checkoutForm">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="orderFirstName">Xaridor ismi *</label>
+            <input type="text" id="orderFirstName" required placeholder="Ismingiz" />
+          </div>
+          <div class="form-group">
+            <label for="orderLastName">Familiyasi *</label>
+            <input type="text" id="orderLastName" required placeholder="Familiyangiz" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="orderPhone">Telefon raqami *</label>
+            <input type="tel" id="orderPhone" required placeholder="+998 90 123 45 67" />
+          </div>
+          <div class="form-group">
+            <label for="orderCity">Shahar / Viloyat *</label>
+            <select id="orderCity" required>
+              <option value="Toshkent shahri">Toshkent shahri</option>
+              <option value="Samarqand">Samarqand</option>
+              <option value="Buxoro">Buxoro</option>
+              <option value="Farg‘ona">Farg‘ona</option>
+              <option value="Andijon">Andijon</option>
+              <option value="Namangan">Namangan</option>
+              <option value="Boshqa hudud">Boshqa hudud</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="orderAddress">Yetkazib berish manzili *</label>
+          <input type="text" id="orderAddress" required placeholder="Ko‘cha, uy va xonadon raqami" />
+        </div>
+        <div class="form-group">
+          <label for="orderPayment">To‘lov usuli (Demo)</label>
+          <select id="orderPayment">
+            <option value="Naqd pul (Yetkazib berilganda)">Naqd pul (Yetkazib berilganda)</option>
+            <option value="Payme / Click (Demo)">Payme / Click (Demo)</option>
+            <option value="Uzcard / Humo karta orqali (Demo)">Uzcard / Humo karta orqali (Demo)</option>
+          </select>
+        </div>
+
+        <div class="checkout-order-box">
+          <div>Buyurtmadagi mahsulotlar: <strong id="checkoutItemsCount">0 ta</strong></div>
+          <div>Umumiy summa: <strong id="checkoutFinalTotal">0 so‘m</strong></div>
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-full">Buyurtmani tasdiqlash</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 6. WISHLIST DRAWER -->
+  <div class="drawer-backdrop" id="wishlistDrawer">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3><i class="fa-solid fa-heart"></i> Sevimlilar ro‘yxati</h3>
+        <button class="modal-close" data-close="wishlistDrawer" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="drawer-body" id="wishlistItemsContainer"></div>
+    </div>
+  </div>
+
+  <!-- 7. INFO MODAL (DELIVERY & PRIVACY POLICY) -->
+  <div class="modal-backdrop" id="infoModal">
+    <div class="modal-box info-modal-box">
+      <button class="modal-close" data-close="infoModal" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      <div id="infoModalContent"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
